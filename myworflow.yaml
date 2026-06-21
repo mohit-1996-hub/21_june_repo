@@ -1,1 +1,10 @@
-
+name: deploy_to_azure
+on: push
+jobs:
+job_name: terraform_install
+runs-on: 
+steps:
+- name:
+uses:
+- name:
+run:
